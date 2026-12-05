@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Vite
+dist/
+dist-ssr/
+*.local
+
+# Angular
+.angular/
+out-tsc/
+
+# IDE
+.vscode/
+.idea/
+
+# Логи батника
+logs/
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,7 @@
+<main class="card">
+  <h1>Привет, {{ name || 'незнакомец' }}</h1>
+  <input [(ngModel)]="name" placeholder="Введите имя" />
+  <p>Счётчик: {{ count }}</p>
+  <button (click)="increment()">+1</button>
+  <button (click)="reset()">Сбросить</button>
+</main>

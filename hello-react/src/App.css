@@ -1,0 +1,2 @@
+.card { max-width: 360px; margin: 2rem auto; padding: 1.5rem; border: 1px solid #ccc; border-radius: 12px; font-family: sans-serif; }
+.card input, .card button { font-size: 1rem; margin: 0.5rem 0.5rem 0.5rem 0; padding: 0.4rem 0.8rem; }
